@@ -1,0 +1,546 @@
+{
+  "replayed_at": "2026-10-21T08:55:18Z",
+  "rates_file": "results/cost-synthetic/rates.csv",
+  "api_calls_made": 0,
+  "priced_as": "anthropic:claude-haiku-5-5",
+  "runs": {
+    "cold": {
+      "measured": {
+        "label": "cold",
+        "measured_at": "2026-10-20T23:02:40Z",
+        "input": "/private/tmp/claude-501/-Users-isaacvazquez-Fundamentals-of-Agentic-AI/475d26cb-83ba-4581-a72d-c9c156fac8c5/scratchpad/syn100.csv",
+        "synthetic_input": true,
+        "rows": 100,
+        "statuses": {
+          "pending": 0,
+          "completed": 99,
+          "quarantined": 1
+        },
+        "stage_seconds": {
+          "prepare": 0.011,
+          "classify": 0.009,
+          "verify": 0.002,
+          "group": 0.008,
+          "rank": 0.002,
+          "memo": 0.002
+        },
+        "wall_clock_seconds": 0.035,
+        "new_enrichment_calls_this_run": 2,
+        "classify_stop_reason": "no_pending",
+        "verifier": {
+          "sample_size": 10,
+          "agreement": {
+            "topic": 1.0,
+            "intent": 1.0,
+            "severity_exact": 1.0
+          },
+          "disagreement_rate": 0.0,
+          "planted_error_caught": true
+        },
+        "controls": {
+          "workers": 1,
+          "batch_size": 25,
+          "effort": "low",
+          "model": "fake-deterministic-v1",
+          "backend": "fake",
+          "max_output_tokens": 4000
+        }
+      },
+      "stages": [
+        {
+          "stage": "classify",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "2",
+          "succeeded": "2",
+          "failed": "0",
+          "records_requested": "48",
+          "usage_unknown": "0",
+          "input_tokens": 2959,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 2987,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.001789,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 2959,
+              "usd_per_million": 0.1,
+              "usd": 0.000296
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 2987,
+              "usd_per_million": 0.5,
+              "usd": 0.001494
+            }
+          ]
+        },
+        {
+          "stage": "verify",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "1",
+          "succeeded": "1",
+          "failed": "0",
+          "records_requested": "10",
+          "usage_unknown": "0",
+          "input_tokens": 1107,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 627,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.000424,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 1107,
+              "usd_per_million": 0.1,
+              "usd": 0.000111
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 627,
+              "usd_per_million": 0.5,
+              "usd": 0.000313
+            }
+          ]
+        },
+        {
+          "stage": "group",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "7",
+          "succeeded": "7",
+          "failed": "0",
+          "records_requested": "54",
+          "usage_unknown": "0",
+          "input_tokens": 2166,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 133,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.000283,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 2166,
+              "usd_per_million": 0.1,
+              "usd": 0.000217
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 133,
+              "usd_per_million": 0.5,
+              "usd": 6.7e-05
+            }
+          ]
+        },
+        {
+          "stage": "memo",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "1",
+          "succeeded": "1",
+          "failed": "0",
+          "records_requested": "0",
+          "usage_unknown": "0",
+          "input_tokens": 2670,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 249,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.000391,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 2670,
+              "usd_per_million": 0.1,
+              "usd": 0.000267
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 249,
+              "usd_per_million": 0.5,
+              "usd": 0.000124
+            }
+          ]
+        }
+      ],
+      "api_cost_usd": 0.002887,
+      "enrichment_api_cost_usd": 0.001789,
+      "cost_per_1000_inputs_usd": 0.01789,
+      "cost_per_completed_record_usd": 2.916e-05,
+      "throughput_records_per_minute": 169714.29,
+      "wall_clock_seconds": 0.035,
+      "summed_call_duration_seconds": 0.0,
+      "local_compute_estimate_usd": 0.0,
+      "unknown_costs": false,
+      "note": "API spend = billed tokens x rates.csv. Summed call durations are not wall-clock when calls overlap."
+    },
+    "warm": {
+      "measured": {
+        "label": "warm",
+        "measured_at": "2026-10-20T23:02:40Z",
+        "input": "/private/tmp/claude-501/-Users-isaacvazquez-Fundamentals-of-Agentic-AI/475d26cb-83ba-4581-a72d-c9c156fac8c5/scratchpad/syn100.csv",
+        "synthetic_input": true,
+        "rows": 100,
+        "statuses": {
+          "pending": 0,
+          "completed": 99,
+          "quarantined": 1
+        },
+        "stage_seconds": {
+          "prepare": 0.001,
+          "classify": 0.005,
+          "verify": 0.002,
+          "group": 0.002,
+          "rank": 0.002,
+          "memo": 0.003
+        },
+        "wall_clock_seconds": 0.015,
+        "new_enrichment_calls_this_run": 0,
+        "classify_stop_reason": "no_pending",
+        "verifier": {
+          "sample_size": 10,
+          "agreement": {
+            "topic": 1.0,
+            "intent": 1.0,
+            "severity_exact": 1.0
+          },
+          "disagreement_rate": 0.0,
+          "planted_error_caught": true
+        },
+        "controls": {
+          "workers": 1,
+          "batch_size": 25,
+          "effort": "low",
+          "model": "fake-deterministic-v1",
+          "backend": "fake",
+          "max_output_tokens": 4000
+        }
+      },
+      "stages": [
+        {
+          "stage": "verify",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "1",
+          "succeeded": "1",
+          "failed": "0",
+          "records_requested": "10",
+          "usage_unknown": "0",
+          "input_tokens": 1107,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 627,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.000424,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 1107,
+              "usd_per_million": 0.1,
+              "usd": 0.000111
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 627,
+              "usd_per_million": 0.5,
+              "usd": 0.000313
+            }
+          ]
+        },
+        {
+          "stage": "group",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "7",
+          "succeeded": "7",
+          "failed": "0",
+          "records_requested": "54",
+          "usage_unknown": "0",
+          "input_tokens": 2166,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 133,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.000283,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 2166,
+              "usd_per_million": 0.1,
+              "usd": 0.000217
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 133,
+              "usd_per_million": 0.5,
+              "usd": 6.7e-05
+            }
+          ]
+        },
+        {
+          "stage": "memo",
+          "provider": "fake",
+          "model": "fake-deterministic-v1",
+          "effort": "low",
+          "label_config": "fake:fake-deterministic-v1|effort=low|prompt=v1|schema=v1",
+          "requests": "1",
+          "succeeded": "1",
+          "failed": "0",
+          "records_requested": "0",
+          "usage_unknown": "0",
+          "input_tokens": 2670,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 249,
+          "duration_ms_sum": "0",
+          "api_cost_usd": 0.000391,
+          "priced": true,
+          "billing_items": [
+            {
+              "unit": "input",
+              "tokens": 2670,
+              "usd_per_million": 0.1,
+              "usd": 0.000267
+            },
+            {
+              "unit": "cached_input",
+              "tokens": 0,
+              "usd_per_million": 0.01,
+              "usd": 0.0
+            },
+            {
+              "unit": "cache_write",
+              "tokens": 0,
+              "usd_per_million": 0.125,
+              "usd": 0.0
+            },
+            {
+              "unit": "output",
+              "tokens": 249,
+              "usd_per_million": 0.5,
+              "usd": 0.000124
+            }
+          ]
+        }
+      ],
+      "api_cost_usd": 0.001098,
+      "enrichment_api_cost_usd": 0,
+      "cost_per_1000_inputs_usd": 0.0,
+      "cost_per_completed_record_usd": 1.109e-05,
+      "throughput_records_per_minute": 396000.0,
+      "wall_clock_seconds": 0.015,
+      "summed_call_duration_seconds": 0.0,
+      "local_compute_estimate_usd": 0.0,
+      "unknown_costs": false,
+      "note": "API spend = billed tokens x rates.csv. Summed call durations are not wall-clock when calls overlap."
+    }
+  },
+  "projection": {
+    "basis": {
+      "pilot_rows": 100,
+      "pilot_completed": 99,
+      "model": "fake:fake-deterministic-v1",
+      "effort": "low",
+      "per_record_tokens": {
+        "input": 29.89,
+        "cached_input": 0.0,
+        "cache_write": 0.0,
+        "output": 30.17
+      },
+      "per_record_api_usd": 1.807e-05,
+      "seconds_per_record_one_worker": 0.0001,
+      "prices_usd_per_million": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "cache_write": 0.125,
+        "output": 0.5
+      }
+    },
+    "volume": {
+      "rows": 660622,
+      "nonempty": 660609,
+      "empty": 13,
+      "distinct_nonempty_texts": 484189
+    },
+    "controls": {
+      "spending_limit_usd": 100.0,
+      "output_token_cap_per_request": 4000,
+      "workers": 4,
+      "fallback_fraction": 0.02
+    },
+    "scenarios": [
+      {
+        "scenario": "base_with_reuse",
+        "exact_text_reuse": true,
+        "first_pass_records": 484189,
+        "token_multiplier": 1.0,
+        "retry_rate": 0.02,
+        "enrichment_usd": 8.93,
+        "verification_usd": 0.02,
+        "fallback_usd": 3.5,
+        "grouping_and_memo_usd": 0.0081,
+        "fixed_overhead_usd": 0.0,
+        "api_total_usd": 12.46,
+        "exceeds_spending_limit": false,
+        "hours_one_worker": 0.18,
+        "hours_with_workers": 0.04,
+        "workers": 4,
+        "local_compute_usd": 0.0,
+        "note": "worker speedup is modeled, not measured; rate limits can make more workers slower"
+      },
+      {
+        "scenario": "base_no_reuse",
+        "exact_text_reuse": false,
+        "first_pass_records": 660609,
+        "token_multiplier": 1.0,
+        "retry_rate": 0.02,
+        "enrichment_usd": 12.18,
+        "verification_usd": 0.02,
+        "fallback_usd": 4.78,
+        "grouping_and_memo_usd": 0.0081,
+        "fixed_overhead_usd": 0.0,
+        "api_total_usd": 16.99,
+        "exceeds_spending_limit": false,
+        "hours_one_worker": 0.18,
+        "hours_with_workers": 0.05,
+        "workers": 4,
+        "local_compute_usd": 0.0,
+        "note": "worker speedup is modeled, not measured; rate limits can make more workers slower"
+      },
+      {
+        "scenario": "conservative_with_reuse",
+        "exact_text_reuse": true,
+        "first_pass_records": 484189,
+        "token_multiplier": 1.5,
+        "retry_rate": 0.05,
+        "enrichment_usd": 13.78,
+        "verification_usd": 0.04,
+        "fallback_usd": 5.25,
+        "grouping_and_memo_usd": 0.0081,
+        "fixed_overhead_usd": 0.0,
+        "api_total_usd": 19.08,
+        "exceeds_spending_limit": false,
+        "hours_one_worker": 0.19,
+        "hours_with_workers": 0.05,
+        "workers": 4,
+        "local_compute_usd": 0.0,
+        "note": "worker speedup is modeled, not measured; rate limits can make more workers slower"
+      },
+      {
+        "scenario": "conservative_no_reuse",
+        "exact_text_reuse": false,
+        "first_pass_records": 660609,
+        "token_multiplier": 1.5,
+        "retry_rate": 0.05,
+        "enrichment_usd": 18.81,
+        "verification_usd": 0.04,
+        "fallback_usd": 7.16,
+        "grouping_and_memo_usd": 0.0081,
+        "fixed_overhead_usd": 0.0,
+        "api_total_usd": 26.01,
+        "exceeds_spending_limit": false,
+        "hours_one_worker": 0.19,
+        "hours_with_workers": 0.05,
+        "workers": 4,
+        "local_compute_usd": 0.0,
+        "note": "worker speedup is modeled, not measured; rate limits can make more workers slower"
+      }
+    ],
+    "memo_note": "One memo and eight grouping calls are counted once; the memo cost is never multiplied by the review count."
+  }
+}

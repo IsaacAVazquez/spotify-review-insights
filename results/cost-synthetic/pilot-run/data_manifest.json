@@ -1,0 +1,10 @@
+{
+  "source": {
+    "file": "syn100.csv",
+    "sha256": "a37787be8a89b15a7afa51ec38df384af008edb5db6b19a5ff08a52b6bbfdfd1",
+    "bytes": 11338
+  },
+  "prepared_at": "2026-10-20T23:02:40Z",
+  "rows": 100,
+  "pending_ids": "records.status = 'pending' in state.sqlite"
+}

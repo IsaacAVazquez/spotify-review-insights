@@ -1,0 +1,9 @@
+rank,issue_id,complaint_count,severity_sum,mean_severity,priority_score
+1,ISS-playback,19,65,3.421053,65
+2,ISS-downloads,14,49,3.500000,49
+3,ISS-access,11,44,4.000000,44
+4,ISS-usability,15,30,2.000000,30
+5,ISS-billing,7,24,3.428571,24
+6,ISS-catalog,7,15,2.142857,15
+7,ISS-support,12,12,1.000000,12
+8,ISS-other,0,0,0.000000,0

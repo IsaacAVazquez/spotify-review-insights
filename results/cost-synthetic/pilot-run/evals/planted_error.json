@@ -1,0 +1,19 @@
+{
+  "synthetic_test": true,
+  "excluded_from_aggregates": true,
+  "review_id": "syn-0000008",
+  "original": {
+    "topic": "other",
+    "severity": 1
+  },
+  "planted_wrong": {
+    "topic": "access",
+    "severity": 5
+  },
+  "verifier": {
+    "topic": "other",
+    "intent": "request",
+    "severity": 1
+  },
+  "caught": true
+}
